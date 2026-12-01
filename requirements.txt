@@ -1,0 +1,6 @@
+feedparser
+pandas
+streamlit
+openai
+requests
+beautifulsoup4
